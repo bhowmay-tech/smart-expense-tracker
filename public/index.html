@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Smart Expense Tracker — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MINOR 08 · FinTech & Analytics</div>
+        <h1>Smart Expense Tracker</h1>
+        <p class="subtitle">Auto-categorized expense ledger with burn-rate forecasting and budget alerts.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <div class="grid-3" style="margin-bottom:18px">
+          <div class="kpi"><div class="val" id="tot">—</div><div class="lbl">Total Spent (₹)</div></div>
+          <div class="kpi"><div class="val" id="proj">—</div><div class="lbl">Projected Month (₹)</div></div>
+          <div class="kpi"><div class="val" id="rem">—</div><div class="lbl">Remaining (₹)</div></div>
+        </div>
+        <div class="grid">
+          <section class="card">
+            <h2>Add Expense</h2>
+            <label>Description</label><input id="t" placeholder="e.g. Uber ride or Coffee" />
+            <label>Amount (₹)</label><input id="a" type="number" placeholder="450" />
+            <div class="row"><button id="addBtn">Add Transaction</button></div>
+            <div id="alert" class="pill" style="margin-top:12px"></div>
+            <div id="cats" style="margin-top:14px"></div>
+          </section>
+          <section class="card"><h2>Transactions</h2><div id="list"></div></section>
+        </div>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · smart-expense-tracker</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

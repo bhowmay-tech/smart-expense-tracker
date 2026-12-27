@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { classifyExpense, summarize, SEED } from '../src/engine.mjs';
+test('auto-classifies common expenses', () => { assert.equal(classifyExpense('Zomato dinner'), 'Food'); assert.equal(classifyExpense('Uber Airport'), 'Transport'); });
+test('computes burn rate projection', () => { const s = summarize(SEED, 15000, 15); assert.ok(s.total > 0); assert.equal(s.projectedMonth, s.total * 2); });
